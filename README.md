@@ -160,27 +160,40 @@ Outfit is the brand typeface. Serve these from media.themarsnetwork.com with `@f
 | `Outfit-Regular.ttf` | Outfit Regular, TrueType | Body copy, site text, Canva Brand Kit | https://raw.githubusercontent.com/marsnetwork90/mns-media/main/mns/fonts/Outfit-Regular.ttf |
 
 ## mns/social/2026-12
-MNS feed cards for Facebook and Instagram, Dec 6 to 12, 2026 (1080x1350 at 2x). Scheduled in Metricool on the MNS brand.
+MNS feed cards for Facebook and Instagram (and two LinkedIn posts), Dec 6 to 12, 2026 (1080x1350 at 2x). Scheduled in Metricool on the MNS brand. The two `orbitmate` cards are on hold (posts pulled to drafts Dec 6). Generator: MNS Marketing\design\social-cards-2026-12\.
 
 | File | Raw URL |
 |---|---|
 | `mns-2026-12-06-holiday-network-checks.png` | https://raw.githubusercontent.com/marsnetwork90/mns-media/main/mns/social/2026-12/mns-2026-12-06-holiday-network-checks.png |
 | `mns-2026-12-06-label-both-ends.png` | https://raw.githubusercontent.com/marsnetwork90/mns-media/main/mns/social/2026-12/mns-2026-12-06-label-both-ends.png |
+| `mns-2026-12-06-whole-home-audio.png` | https://raw.githubusercontent.com/marsnetwork90/mns-media/main/mns/social/2026-12/mns-2026-12-06-whole-home-audio.png |
 | `mns-2026-12-07-delivery-texts.png` | https://raw.githubusercontent.com/marsnetwork90/mns-media/main/mns/social/2026-12/mns-2026-12-07-delivery-texts.png |
+| `mns-2026-12-07-mara-hq.png` | https://raw.githubusercontent.com/marsnetwork90/mns-media/main/mns/social/2026-12/mns-2026-12-07-mara-hq.png |
 | `mns-2026-12-07-mara.png` | https://raw.githubusercontent.com/marsnetwork90/mns-media/main/mns/social/2026-12/mns-2026-12-07-mara.png |
+| `mns-2026-12-07-orbitmate.png` | https://raw.githubusercontent.com/marsnetwork90/mns-media/main/mns/social/2026-12/mns-2026-12-07-orbitmate.png |
+| `mns-2026-12-07-release-channels.png` | https://raw.githubusercontent.com/marsnetwork90/mns-media/main/mns/social/2026-12/mns-2026-12-07-release-channels.png |
 | `mns-2026-12-08-m365-cleanup.png` | https://raw.githubusercontent.com/marsnetwork90/mns-media/main/mns/social/2026-12/mns-2026-12-08-m365-cleanup.png |
+| `mns-2026-12-08-managed-it.png` | https://raw.githubusercontent.com/marsnetwork90/mns-media/main/mns/social/2026-12/mns-2026-12-08-managed-it.png |
+| `mns-2026-12-08-website-basics.png` | https://raw.githubusercontent.com/marsnetwork90/mns-media/main/mns/social/2026-12/mns-2026-12-08-website-basics.png |
 | `mns-2026-12-08-wifi-dead-zones.png` | https://raw.githubusercontent.com/marsnetwork90/mns-media/main/mns/social/2026-12/mns-2026-12-08-wifi-dead-zones.png |
 | `mns-2026-12-09-backups.png` | https://raw.githubusercontent.com/marsnetwork90/mns-media/main/mns/social/2026-12/mns-2026-12-09-backups.png |
+| `mns-2026-12-09-morning-page.png` | https://raw.githubusercontent.com/marsnetwork90/mns-media/main/mns/social/2026-12/mns-2026-12-09-morning-page.png |
+| `mns-2026-12-09-prewire.png` | https://raw.githubusercontent.com/marsnetwork90/mns-media/main/mns/social/2026-12/mns-2026-12-09-prewire.png |
 | `mns-2026-12-09-protect-alarm.png` | https://raw.githubusercontent.com/marsnetwork90/mns-media/main/mns/social/2026-12/mns-2026-12-09-protect-alarm.png |
+| `mns-2026-12-10-orbitmate-handles.png` | https://raw.githubusercontent.com/marsnetwork90/mns-media/main/mns/social/2026-12/mns-2026-12-10-orbitmate-handles.png |
 | `mns-2026-12-10-outdoor-lighting.png` | https://raw.githubusercontent.com/marsnetwork90/mns-media/main/mns/social/2026-12/mns-2026-12-10-outdoor-lighting.png |
 | `mns-2026-12-10-winter-break.png` | https://raw.githubusercontent.com/marsnetwork90/mns-media/main/mns/social/2026-12/mns-2026-12-10-winter-break.png |
+| `mns-2026-12-11-listings-match.png` | https://raw.githubusercontent.com/marsnetwork90/mns-media/main/mns/social/2026-12/mns-2026-12-11-listings-match.png |
+| `mns-2026-12-11-local-smart-home.png` | https://raw.githubusercontent.com/marsnetwork90/mns-media/main/mns/social/2026-12/mns-2026-12-11-local-smart-home.png |
+| `mns-2026-12-11-network-down.png` | https://raw.githubusercontent.com/marsnetwork90/mns-media/main/mns/social/2026-12/mns-2026-12-11-network-down.png |
 | `mns-2026-12-11-password-manager.png` | https://raw.githubusercontent.com/marsnetwork90/mns-media/main/mns/social/2026-12/mns-2026-12-11-password-manager.png |
 | `mns-2026-12-11-website-assistant.png` | https://raw.githubusercontent.com/marsnetwork90/mns-media/main/mns/social/2026-12/mns-2026-12-11-website-assistant.png |
 | `mns-2026-12-12-camera-check.png` | https://raw.githubusercontent.com/marsnetwork90/mns-media/main/mns/social/2026-12/mns-2026-12-12-camera-check.png |
+| `mns-2026-12-12-unifi-backups.png` | https://raw.githubusercontent.com/marsnetwork90/mns-media/main/mns/social/2026-12/mns-2026-12-12-unifi-backups.png |
 | `mns-2026-12-12-who-we-are.png` | https://raw.githubusercontent.com/marsnetwork90/mns-media/main/mns/social/2026-12/mns-2026-12-12-who-we-are.png |
 
 ## sunshine-elf-post/social/2026-12
-Sunshine Elf Post feed images, stories, carousel and reel for Dec 6 to 12, 2026. `elf-kit-*` are copies of the December kit in MNS Marketing\sunshine-elf-post-2026-12; `elf-2026-12-*` are new. Scheduled in Metricool on the Sunshine Elf Post brand.
+Sunshine Elf Post feed images, stories, carousel, reel and Pinterest pins for Dec 6 to 12, 2026. `elf-kit-*` are copies of the December kit in MNS Marketing\sunshine-elf-post-2026-12; `elf-2026-12-*` are new 4:5 graphics; `pin-2026-12-*` are 2:3 Pinterest pins with no dates on the image. Scheduled in Metricool on the Sunshine Elf Post brand (Facebook, Instagram, TikTok, Pinterest).
 
 | File | Raw URL |
 |---|---|
@@ -204,3 +217,6 @@ Sunshine Elf Post feed images, stories, carousel and reel for Dec 6 to 12, 2026.
 | `elf-kit-15-story-countdown-5-days-post-dec-09.png` | https://raw.githubusercontent.com/marsnetwork90/mns-media/main/sunshine-elf-post/social/2026-12/elf-kit-15-story-countdown-5-days-post-dec-09.png |
 | `elf-kit-16-story-countdown-3-days-post-dec-11.png` | https://raw.githubusercontent.com/marsnetwork90/mns-media/main/sunshine-elf-post/social/2026-12/elf-kit-16-story-countdown-3-days-post-dec-11.png |
 | `elf-kit-22-reel-letter-writes-itself.mp4` | https://raw.githubusercontent.com/marsnetwork90/mns-media/main/sunshine-elf-post/social/2026-12/elf-kit-22-reel-letter-writes-itself.mp4 |
+| `pin-2026-12-brothers-and-sisters.png` | https://raw.githubusercontent.com/marsnetwork90/mns-media/main/sunshine-elf-post/social/2026-12/pin-2026-12-brothers-and-sisters.png |
+| `pin-2026-12-pet-note.png` | https://raw.githubusercontent.com/marsnetwork90/mns-media/main/sunshine-elf-post/social/2026-12/pin-2026-12-pet-note.png |
+| `tiktok` | https://raw.githubusercontent.com/marsnetwork90/mns-media/main/sunshine-elf-post/social/2026-12/tiktok |
