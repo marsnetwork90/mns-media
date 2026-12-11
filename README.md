@@ -242,6 +242,9 @@ Sunshine Elf Post feed images, stories, carousel, reel and Pinterest pins for De
 | `pin-2026-12-dear-santa.png` | https://raw.githubusercontent.com/marsnetwork90/mns-media/main/sunshine-elf-post/social/2026-12/pin-2026-12-dear-santa.png |
 | `pin-2026-12-printable-letter.png` | https://raw.githubusercontent.com/marsnetwork90/mns-media/main/sunshine-elf-post/social/2026-12/pin-2026-12-printable-letter.png |
 | `pin-2026-12-print-at-grandmas.png` | https://raw.githubusercontent.com/marsnetwork90/mns-media/main/sunshine-elf-post/social/2026-12/pin-2026-12-print-at-grandmas.png |
+| `pin-2026-12-elf-reads-every-letter.png` | https://raw.githubusercontent.com/marsnetwork90/mns-media/main/sunshine-elf-post/social/2026-12/pin-2026-12-elf-reads-every-letter.png |
+| `pin-2026-12-santa-en-espanol.png` | https://raw.githubusercontent.com/marsnetwork90/mns-media/main/sunshine-elf-post/social/2026-12/pin-2026-12-santa-en-espanol.png |
+| `pin-2026-12-what-to-tell-the-elves.png` | https://raw.githubusercontent.com/marsnetwork90/mns-media/main/sunshine-elf-post/social/2026-12/pin-2026-12-what-to-tell-the-elves.png |
 | `elf-tt-2026-12-14-1.jpg` | https://raw.githubusercontent.com/marsnetwork90/mns-media/main/sunshine-elf-post/social/2026-12/tiktok/photos/elf-tt-2026-12-14-1.jpg |
 | `elf-tt-2026-12-14-2.jpg` | https://raw.githubusercontent.com/marsnetwork90/mns-media/main/sunshine-elf-post/social/2026-12/tiktok/photos/elf-tt-2026-12-14-2.jpg |
 | `elf-tt-2026-12-15-1.jpg` | https://raw.githubusercontent.com/marsnetwork90/mns-media/main/sunshine-elf-post/social/2026-12/tiktok/photos/elf-tt-2026-12-15-1.jpg |
