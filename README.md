@@ -191,6 +191,8 @@ MNS feed cards for Facebook and Instagram (and two LinkedIn posts), Dec 6 to 12,
 | `mns-2026-12-12-camera-check.png` | https://raw.githubusercontent.com/marsnetwork90/mns-media/main/mns/social/2026-12/mns-2026-12-12-camera-check.png |
 | `mns-2026-12-12-unifi-backups.png` | https://raw.githubusercontent.com/marsnetwork90/mns-media/main/mns/social/2026-12/mns-2026-12-12-unifi-backups.png |
 | `mns-2026-12-12-who-we-are.png` | https://raw.githubusercontent.com/marsnetwork90/mns-media/main/mns/social/2026-12/mns-2026-12-12-who-we-are.png |
+| `mns-2026-12-14-wifi-in-the-walls.png` | https://raw.githubusercontent.com/marsnetwork90/mns-media/main/mns/social/2026-12/mns-2026-12-14-wifi-in-the-walls.png |
+| `mara-2026-12-16-calls-fly-away.png` | https://raw.githubusercontent.com/marsnetwork90/mns-media/main/mns/social/2026-12/mara-2026-12-16-calls-fly-away.png |
 
 ## sunshine-elf-post/social/2026-12
 Sunshine Elf Post feed images, stories, carousel, reel and Pinterest pins for Dec 6 to 12, 2026. `elf-kit-*` are copies of the December kit in MNS Marketing\sunshine-elf-post-2026-12; `elf-2026-12-*` are new 4:5 graphics; `pin-2026-12-*` are 2:3 Pinterest pins with no dates on the image. Scheduled in Metricool on the Sunshine Elf Post brand (Facebook, Instagram, TikTok, Pinterest).
@@ -200,6 +202,7 @@ Sunshine Elf Post feed images, stories, carousel, reel and Pinterest pins for De
 | `elf-2026-12-09-brothers-and-sisters.png` | https://raw.githubusercontent.com/marsnetwork90/mns-media/main/sunshine-elf-post/social/2026-12/elf-2026-12-09-brothers-and-sisters.png |
 | `elf-2026-12-10-pet-note.png` | https://raw.githubusercontent.com/marsnetwork90/mns-media/main/sunshine-elf-post/social/2026-12/elf-2026-12-10-pet-note.png |
 | `elf-2026-12-12-last-weekend.png` | https://raw.githubusercontent.com/marsnetwork90/mns-media/main/sunshine-elf-post/social/2026-12/elf-2026-12-12-last-weekend.png |
+| `elf-2026-12-15-dear-santa.png` | https://raw.githubusercontent.com/marsnetwork90/mns-media/main/sunshine-elf-post/social/2026-12/elf-2026-12-15-dear-santa.png |
 | `elf-kit-01-feed-santa-knows-their-town.png` | https://raw.githubusercontent.com/marsnetwork90/mns-media/main/sunshine-elf-post/social/2026-12/elf-kit-01-feed-santa-knows-their-town.png |
 | `elf-kit-02-feed-biscuit-pinecone.png` | https://raw.githubusercontent.com/marsnetwork90/mns-media/main/sunshine-elf-post/social/2026-12/elf-kit-02-feed-biscuit-pinecone.png |
 | `elf-kit-03-feed-es-carta-en-espanol.png` | https://raw.githubusercontent.com/marsnetwork90/mns-media/main/sunshine-elf-post/social/2026-12/elf-kit-03-feed-es-carta-en-espanol.png |
